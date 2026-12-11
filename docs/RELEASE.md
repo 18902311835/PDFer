@@ -15,7 +15,7 @@
 
 ```sh
 python tools/make-source.py
-# 自定义正式版标识：python tools/make-source.py --version 1.0.1
+# 自定义正式版标识：python tools/make-source.py --version 1.0.0
 ```
 
 源码 ZIP 使用排序后的文件列表、固定归档时间和标准权限。同一源码与同一 Python/zlib 环境可重复生成相同字节。归档校验通过后才提交 ZIP 与 `.zip.sha256`。复制或上传完成后请对最终文件执行 `sha256sum -c PDFer-<版本>-source.zip.sha256`，并对照待发二进制的项目源码指纹。

@@ -136,4 +136,4 @@ python tools/regenerate-fixtures.py --out ../PDFer-fixture-review
 
 可用 `python tools/pdfer_document.py --verify book.md --verify-svg` 校验矢量资产是否与原件重新生成的 SVG 一致。Word 往返工具从 DOCX 精确恢复原 PDF 时要求使用新文件名。参见 [文档模式说明](docs/DOCUMENT-PROFILE.md)。
 
-GitHub 发行页同时提供 Qt 6.11.1 对应源码、静态构建配置与完整第三方许可文本。仓库 HEAD 含 1.0.0 发行后的文档修订；1.0.0 构建对应源码以 `v1.0.0` 标签及 `PDFer-1.0.0-source.zip` 附件为准。
+GitHub 发行页同时提供 Qt 6.11.1 对应源码、静态构建配置与完整第三方许可文本。仓库 HEAD 含 1.0.0 发行后的文档修订；1.0.0 构建对应源码以 `v1.0.0` 标签及 `PDFer-1.0.0-source.zip` 附件为准。HEAD 的文档修订（包括 `CMakeLists.txt` 版本行）会改变从 HEAD 计算的源码指纹，因此二进制内嵌指纹 `a4b21d6e…` 对应的是标签与源码附件，而不是 HEAD。

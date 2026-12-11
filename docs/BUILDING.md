@@ -37,7 +37,7 @@ bld.bat clean
 ```
 
 输出为 `build/windows-msvc-x64/PDFer.exe`，CLI 为 `pdfer_pdf2md.exe`。
-默认 `OCR=ON`；精简构建可 `set OCR=OFF`。正式版本号可 `set RELEASE_VERSION=1.0.1`。
+默认 `OCR=ON`；精简构建可 `set OCR=OFF`。正式版本号可 `set RELEASE_VERSION=1.0.0`。
 脚本强制启用测试；没有测试也返回失败。CTest 输出记录在
 `build/windows-msvc-x64/pdfer-ctest.log`。切换 Qt kit 时使用 `bld.bat clean`。
 
