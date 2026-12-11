@@ -1,6 +1,6 @@
 # 更新记录 / Changelog
 
-## 1.0.1 · 2026-12-10
+## 1.0.0 发行修订 · 2026-12-10
 
 - 改善高倍率和高 DPI 屏幕上的 PDF 文字清晰度。按屏幕分辨率对可见区域进行超采样，再平滑缩小，以保留中文细笔画。
 - Sharpened PDF text at high zoom and on high-DPI displays by supersampling visible regions.

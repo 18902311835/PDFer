@@ -135,3 +135,5 @@ python tools/verify-release.py $Stage $Record
 ```
 
 将 `$QtSources`、`$MuPdfSources`、`$Notices`、`$Stage`、`$Record` 和 `$Version` 设为本次构建的真实路径及版本。命令使用新的许可输出目录与附件暂存目录。将项目源码、Qt 和 MuPDF 归档、文档及验收记录也放进暂存目录。校验器检查项目指纹、EXE 头、静态构建元数据、下载地址的一致性、内外两层校验值与许可目录完整性。第三方源码是否实际用于编译，必须由构建记录、归档和原生重建共同证明。
+
+静态 Qt 发行页必须同时提供 Qt 对应源码（qtbase + qtwebengine）与静态构建配置；运行包必须包含完整第三方许可文本目录（Windows `THIRD-PARTY-NOTICES/`，Linux / 麒麟 `share/doc/pdfer/licenses/third-party/`）。

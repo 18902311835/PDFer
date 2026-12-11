@@ -102,3 +102,10 @@ MuPDF 的 Linux OCR 库位于 `build/shared-ocr-release/libmupdf.so`。
 变化时刷新本工程对象与 autogen，不把应用指纹宏加到 MuPDF 库。
 GUI 与 CLI 都将实际编译时的指纹嵌入程序，打包时核对配置记录与二进制。
 外部依赖的修改仍须自行重建对应库。
+
+## 发行时的源码与 LGPL 材料
+
+静态 Qt 发行须把 Qt 6.11.1 对应源码（qtbase + qtwebengine，含 PDFium）与本次静态构建配置随发行页提供，供收件人按 LGPL v3 重建或重链接。构建时设置
+`-DPDFER_SOURCE_URL=https://github.com/18902311835/PDFer/releases/tag/<版本>`，使程序内嵌与 `SOURCE-INFO.txt` 指向实际源码页。
+
+运行包须包含 `tools/collect-notices.py` 从实际 Qt / MuPDF 源码树收集的完整第三方许可文本：Windows 用 `-NoticesDir` 放入 `THIRD-PARTY-NOTICES/`，Linux 放入 `share/doc/pdfer/licenses/third-party/`。

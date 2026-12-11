@@ -3,7 +3,7 @@
 [English](README.en.md) · [更新记录](CHANGELOG.md)
 
 PDFer 是以 GNU AGPL v3 共享的跨平台 PDF 阅读、OCR、原生编辑和 Markdown 导出工具。
-当前版本为 **1.0.1**。本候选版增加 PDF 版本比较，支持并排查看、定位页面变化与导出比较报告。公开发行流程见 [发行与开源共享](docs/RELEASE.md)。
+当前版本为 **1.0.0**。1.0.0 包含 PDF 版本比较，支持并排查看、定位页面变化与导出比较报告。公开发行流程见 [发行与开源共享](docs/RELEASE.md)。
 
 | 目标平台 | CPU / CMake preset | 程序 | 发行形式 |
 |---|---|---|---|
@@ -102,8 +102,7 @@ python tools/make-source.py
 第三方组件各自保留原许可，见 [THIRD_PARTY.md](THIRD_PARTY.md)。
 运行时、同版本项目源码、准确的依赖源码/修改及所需重链接材料应作为同一发行的材料提供。
 
-当前未指定已经公开且经过验证的仓库地址。发布者可通过 `PDFER_SOURCE_URL` 配置准确的源码下载页；
-本轮没有创建远程仓库、上传 CI 或发布二进制。贡献方法见 [CONTRIBUTING.md](CONTRIBUTING.md)。
+源码仓库与发行页：<https://github.com/18902311835/PDFer>（发行版 <https://github.com/18902311835/PDFer/releases/tag/v1.0.0>）。官方二进制、同版本工程源码、MuPDF / Qt 源码与第三方许可材料在同一发行页提供。贡献方法见 [CONTRIBUTING.md](CONTRIBUTING.md)。
 
 ## 开发验证
 
@@ -136,3 +135,5 @@ python tools/regenerate-fixtures.py --out ../PDFer-fixture-review
 原生文字、坐标、矢量页面、144 DPI 像素参考及原始 PDF 分开保存；不推测 LaTeX，不调用 OCR。
 
 可用 `python tools/pdfer_document.py --verify book.md --verify-svg` 校验矢量资产是否与原件重新生成的 SVG 一致。Word 往返工具从 DOCX 精确恢复原 PDF 时要求使用新文件名。参见 [文档模式说明](docs/DOCUMENT-PROFILE.md)。
+
+GitHub 发行页同时提供 Qt 6.11.1 对应源码、静态构建配置与完整第三方许可文本。仓库 HEAD 含 1.0.0 发行后的文档修订；1.0.0 构建对应源码以 `v1.0.0` 标签及 `PDFer-1.0.0-source.zip` 附件为准。
