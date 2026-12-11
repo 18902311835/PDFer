@@ -1,0 +1,5 @@
+<RCC>
+  <qresource prefix="/pdfer-tools">
+    <file alias="pdfer_document.py">../tools/pdfer_document.py</file>
+  </qresource>
+</RCC>

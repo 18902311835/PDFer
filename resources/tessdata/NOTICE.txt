@@ -1,0 +1,10 @@
+PDFer bundled OCR language data
+
+eng.traineddata and chi_sim.traineddata are from the tessdata_fast project:
+https://github.com/tesseract-ocr/tessdata_fast
+They retain their original authorship and are distributed under Apache-2.0.
+License text: licenses/Apache-2.0.txt in the source or Windows package;
+Contents/Resources/licenses/Apache-2.0.txt in the macOS app;
+share/doc/pdfer/licenses/Apache-2.0.txt in a Linux installation.
+See SHA256SUMS for the exact bytes redistributed by this project.
+These language models are data, separate from the PDFer application license.

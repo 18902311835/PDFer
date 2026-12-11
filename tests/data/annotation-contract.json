@@ -1,0 +1,83 @@
+{
+  "sample-rich-highlight.pdf": [
+    {
+      "page": 0,
+      "type": 8,
+      "rect": [
+        71.64289855957031,
+        692.375,
+        251.3571014404297,
+        703.625
+      ],
+      "vertices": [
+        [
+          74.0,
+          693.0
+        ],
+        [
+          249.0,
+          693.0
+        ],
+        [
+          74.0,
+          703.0
+        ],
+        [
+          249.0,
+          703.0
+        ]
+      ],
+      "info": {
+        "content": "",
+        "name": "",
+        "title": "",
+        "creationDate": "D:20261115103558Z",
+        "modDate": "D:20261115103558Z",
+        "subject": ""
+      },
+      "colors": {
+        "stroke": [
+          1.0,
+          0.8392156958580017,
+          0.0
+        ],
+        "fill": []
+      },
+      "flags": 4,
+      "opacity": 0.4000000059604645,
+      "appearance_sha256": "9e94a1b1195d7f397c1fd1e64c3ee4029b5d10fa724200aa22d2b0d83550595f"
+    }
+  ],
+  "sample-rich-批注.pdf": [
+    {
+      "page": 0,
+      "type": 0,
+      "rect": [
+        523.5,
+        89.03997802734375,
+        543.5,
+        109.03997802734375
+      ],
+      "vertices": null,
+      "info": {
+        "content": "this tesr",
+        "name": "",
+        "title": "",
+        "creationDate": "D:20261115113435Z",
+        "modDate": "D:20261115113435Z",
+        "subject": ""
+      },
+      "colors": {
+        "stroke": [
+          1.0,
+          1.0,
+          0.0
+        ],
+        "fill": []
+      },
+      "flags": 28,
+      "opacity": -1,
+      "appearance_sha256": "02f9b5ec8948200efc67ca4d2166bbb1a75fa9cd047c6e7d2b095b5253babe47"
+    }
+  ]
+}

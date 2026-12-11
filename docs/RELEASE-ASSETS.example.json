@@ -1,0 +1,15 @@
+{
+  "version": "1.0.1",
+  "release_url": "https://example.invalid/replace-with-release-page",
+  "reviewed_by": "",
+  "assets": {
+    "runtime": {"file": "PDFer-1.0.1-windows-x64.zip", "sha256": ""},
+    "project_source": {"file": "PDFer-1.0.1-source.zip", "sha256": ""},
+    "qt_source": {"file": "Qt-source.tar.xz", "sha256": ""},
+    "mupdf_source": {"file": "MuPDF-1.27.2-source.zip", "sha256": ""},
+    "build_record": {"file": "windows-x64-build.md", "sha256": ""},
+    "native_validation": {"file": "windows-x64-native-validation.txt", "sha256": ""},
+    "modified_qt_validation": {"file": "windows-x64-modified-qt.txt", "sha256": ""},
+    "security_review": {"file": "windows-x64-dependency-review.md", "sha256": ""}
+  }
+}

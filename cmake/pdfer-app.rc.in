@@ -1,0 +1,35 @@
+#include <windows.h>
+
+// Application icon (taskbar, Alt+Tab, Explorer file listing).
+IDI_ICON1 ICON DISCARDABLE "@PDFER_APP_ICON@"
+
+// Version information shown by Windows Explorer / file properties.
+// Kept in ASCII on purpose: the resource compiler does not use /utf-8.
+VS_VERSION_INFO VERSIONINFO
+ FILEVERSION    @PDFER_RC_VERSION@
+ PRODUCTVERSION @PDFER_RC_VERSION@
+ FILEFLAGSMASK  VS_FFI_FILEFLAGSMASK
+ FILEFLAGS      @PDFER_RC_FLAGS@
+ FILEOS         VOS_NT_WINDOWS32
+ FILETYPE       VFT_APP
+ FILESUBTYPE    VFT2_UNKNOWN
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "080404B0"
+        BEGIN
+            VALUE "CompanyName",      "PDFer"
+            VALUE "FileDescription",  "PDFer - PDF viewer"
+            VALUE "FileVersion",      "@PDFER_RELEASE_VERSION@"
+            VALUE "InternalName",     "PDFer"
+            VALUE "LegalCopyright",   "Copyright (C) 2026 Ma Deyou. AGPL v3."
+            VALUE "OriginalFilename", "PDFer.exe"
+            VALUE "ProductName",      "PDFer"
+            VALUE "ProductVersion",   "@PDFER_RELEASE_VERSION@"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x0804, 1200
+    END
+END

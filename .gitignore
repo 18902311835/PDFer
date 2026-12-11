@@ -1,0 +1,7 @@
+/build/
+/dist/
+/_deps/
+/CMakeUserPresets.json
+__pycache__/
+*.py[cod]
+*.user

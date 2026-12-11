@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>PDFer User Guide</title>
+<style>
+body { margin: 18px 24px; }
+h1 { font-size: 24pt; margin-bottom: 8px; }
+h2 { font-size: 15pt; margin-top: 22px; margin-bottom: 6px; }
+p, li, td { line-height: 1.35; }
+th, td { padding: 5px 8px; text-align: left; }
+</style>
+</head>
+<body>
+<h1>PDFer User Guide</h1>
+<p>Choose the Windows, macOS, Linux, or Kylin package built for your operating system and processor. Press <b>F1</b> to open this guide.</p>
+<p>Choose <b>Language</b> on the welcome screen or <b>Help → Language</b> in the document window. Save your work and reopen PDFer to apply the language to menus, messages, dialogs, and this guide.</p>
+<p><a href="#open">Open and navigate</a> · <a href="#copy">Select and copy</a> · <a href="#search">Find</a> · <a href="#print">Print and review</a> · <a href="#edit-pdf">Edit PDF</a> · <a href="#compare">Compare PDFs</a> · <a href="#save">Save and export</a> · <a href="#keys">Shortcuts</a> · <a href="#troubleshooting">Troubleshooting</a></p>
+<hr>
+
+<a name="open"></a><h2>Open and Navigate</h2>
+<ol>
+<li>Press <b>Ctrl+O</b> to open one or more PDFs or drop them on the window. Files opened from the system file manager are sent to the running instance.</li>
+<li>Click a tab or use <b>Ctrl+Tab</b> and <b>Ctrl+Shift+Tab</b> to switch documents. Opening the same path again switches to its existing tab.</li>
+<li>Press <b>Ctrl+W</b> or click the tab's × to close it. The welcome screen remains available after you close the last tab.</li>
+<li>Enter a password when prompted. To navigate, enter a page number and press <b>Enter</b>, or press <b>Page Up</b> or <b>Page Down</b>.</li>
+<li>Press <b>F4</b> to show bookmarks and page thumbnails. Use <b>Alt+Left</b> and <b>Alt+Right</b> to move through view history.</li>
+<li>Use the toolbar to zoom or fit the page. Use <b>View</b> to choose Single Page or Continuous Pages. Press <b>F11</b> for full screen.</li>
+</ol>
+<p>Press <b>Ctrl+D</b> for file and document properties, including page count, author, and PDF producer.</p>
+
+<a name="copy"></a><h2>Select and Copy Text</h2>
+<p>Drag from the first character to the last character on the same page. Press <b>Ctrl+C</b> with the page focused, or choose <b>Copy Selected Text</b> from the context menu. Use <b>Edit → Copy Current Page Text</b> to copy the whole page.</p>
+<p>Copying produces plain text in the order given by the PDF text layer. Copy across pages one page at a time. In PDFer, text copying uses MuPDF to check document permissions.</p>
+
+<a name="search"></a><h2>Find Text</h2>
+<p>Press <b>Ctrl+F</b> and enter a search term. Use <b>F3</b> and <b>Shift+F3</b> for the next or previous match, <b>Ctrl+Shift+F</b> for the results list, and <b>Esc</b> to close the Find bar.</p>
+
+<a name="print"></a><h2>Print and Review</h2>
+<p>Press <b>Ctrl+P</b> to pick a printer, page range, and orientation. Printing fits each page to the printable area while keeping its proportions. The printer driver and PDF permissions determine the available options.</p>
+<p>Click <b>Annotations</b> on the toolbar to open the annotation list and tools. Filter by type, text, or author. Select an annotation to jump to its page and locate it.</p>
+<p>Pick <b>Note</b>, <b>Add Text</b>, or <b>Stamp</b>, then click where it should appear. Add Text supports multiple lines, Chinese characters, font size, and color. Drag to draw a rectangle or ellipse. For highlighting, underlining, strikeout, or squiggly underline, select text from the page.</p>
+<p>Use <b>Freehand</b> to draw a stroke or click to make a dot. Pen Color and Pen Width apply to the next strokes. Leave Freehand on while drawing separate parts of a signature. Press <b>Esc</b> to finish.</p>
+<p>Choose <b>Review → Select / Move</b>. Click a freehand mark or text annotation, or drag from a blank area to enclose several. Release the mouse, then drag anywhere inside the selection to move the group on the same page. The outline previews the destination. Release the mouse to apply it.</p>
+<p>Use <b>Undo</b> or <b>Ctrl+Z</b> to undo a stroke, text insertion, or move. A group move is one edit. Use <b>Redo</b> to restore it and <b>Ctrl+S</b> to save.</p>
+<p>In the annotation panel, you can edit, reply, recolor eligible markup, delete, or export annotations as JSON, subject to document permissions. Delete replies before deleting their parent annotation.</p>
+
+<a name="edit-pdf"></a><h2>Edit PDF</h2>
+<p>Use <b>Edit PDF → Organize Pages</b> to rotate, reorder, insert, extract, crop, or delete pages. Type a range such as <b>1–4, 7</b> or use Quick Select for all, odd, or even pages. Drag selected thumbnails to reorder them. Preview a crop and adjust its margins in millimeters.</p>
+<p>Choose <b>Insert Image</b>, click the page, choose a PNG or JPEG, and set the width. Changes are kept in the current tab. An asterisk indicates unsaved edits.</p>
+<p>Choose <b>Page → Export Current Page as PDF</b> for a one-page copy. Choose <b>File → Merge PDFs</b> to combine documents in the listed order. Annotations and web links are copied with the pages. Internal links are adjusted when the destination page is included.</p>
+
+<a name="compare"></a><h2>Compare PDF Versions</h2>
+<p>Open the baseline and choose <b>File → Compare PDF Versions</b>. Pick the revised PDF. If the baseline has unsaved edits, the comparison uses its visible preview.</p>
+<p>Use the side-by-side view to inspect changed, added, or removed pages. Clear <b>Show Differences Only</b> to see all page pairs. <b>Export Report</b> creates a PDF summary or JSON details.</p>
+<p>Comparison checks rendered pages and visible annotations at a reference resolution of 96 DPI, with a 2048-pixel limit on the longest side. Unique identical pages help align the files. Review repeated or reordered pages manually and check bookmarks, attachments, hidden text, and link destinations separately.</p>
+
+<a name="save"></a><h2>Save and Export</h2>
+<ul>
+<li><b>Ctrl+S</b> saves edits. The first save asks for a copy destination. Later saves update that copy. Use <b>File → Save As</b> for a different location.</li>
+<li><b>Ctrl+M</b> exports Markdown. Choose which tables, images, headings, and page previews to include. Keep the Markdown and its referenced image folder together. Scanned pages need OCR for searchable text in the export.</li>
+<li>The CLI option <code>--lossless-document</code> requires Python and PyMuPDF. Its asset bundle includes the original PDF. Check the original as well as the Markdown before sharing the bundle.</li>
+<li>Editing, printing, copying, and Markdown export are available in builds with MuPDF. A Qt-only build supports reading, search, navigation, comparison, and saving a copy.</li>
+</ul>
+
+<a name="keys"></a><h2>Common Shortcuts</h2>
+<table border="1" cellspacing="0">
+<tr><th>Shortcut</th><th>Action</th></tr>
+<tr><td>Ctrl+O / Ctrl+S</td><td>Open PDF / Save edits</td></tr>
+<tr><td>Ctrl+Z</td><td>Undo document edit</td></tr>
+<tr><td>Ctrl+Tab / Ctrl+Shift+Tab</td><td>Next / previous tab</td></tr>
+<tr><td>Ctrl+W</td><td>Close current tab</td></tr>
+<tr><td>Ctrl+C</td><td>Copy selected page text</td></tr>
+<tr><td>Ctrl+F / Ctrl+Shift+F</td><td>Find / Show search results</td></tr>
+<tr><td>F3 / Shift+F3</td><td>Next / previous match</td></tr>
+<tr><td>Ctrl+G / Ctrl+D</td><td>Go to page / Document properties</td></tr>
+<tr><td>Ctrl+P / Ctrl+M</td><td>Print / Export Markdown</td></tr>
+<tr><td>F1 / F4 / F11</td><td>User Guide / Navigation / Full screen</td></tr>
+</table>
+
+<a name="troubleshooting"></a><h2>Troubleshooting</h2>
+<ul>
+<li><b>Text cannot be selected or searched.</b> A scanned PDF may contain page images only. Use a version with a text layer or run OCR.</li>
+<li><b>The file changed on disk.</b> Reopen the PDF before copying, printing, or exporting.</li>
+<li><b>Copied text wraps in an unexpected order.</b> Copy complex tables or columns in smaller sections and check the result.</li>
+<li><b>Set the default viewer in Windows.</b> Under Help, register the PDF file type, then choose Set as Default PDF Viewer. Windows provides the final selection dialog.</li>
+</ul>
+</body>
+</html>

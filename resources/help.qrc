@@ -1,0 +1,6 @@
+<RCC>
+    <qresource prefix="/help">
+        <file alias="user-guide.zh_CN.html">help/user-guide.zh_CN.html</file>
+        <file alias="user-guide.en.html">help/user-guide.en.html</file>
+    </qresource>
+</RCC>
